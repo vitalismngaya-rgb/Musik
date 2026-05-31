@@ -1,0 +1,6 @@
+{
+  "name": "Mnyaru Z",
+  "description": "Professional AI Music Studio to generate high-quality Swahili and English songs. Features lyrics & beat creators, vocal processing, and multi-track mastering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
